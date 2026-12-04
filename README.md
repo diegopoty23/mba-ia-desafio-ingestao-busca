@@ -48,36 +48,60 @@ git clone https://github.com/diegopoty23/mba-ia-desafio-ingestao-busca.git
 cd mba-ia-desafio-ingestao-busca
 ```
 
-Crie e ative o ambiente virtual.
+### 1. Criar e ativar o ambiente virtual
 
 **Windows (Git Bash):**
 
 ```bash
-python -m venv venv
+py -3.12 -m venv venv
 source venv/Scripts/activate
 ```
 
 **Windows (CMD):**
 
 ```cmd
-python -m venv venv
+py -3.12 -m venv venv
 venv\Scripts\activate
 ```
 
 **Linux/macOS:**
 
 ```bash
-python3 -m venv venv
+python3.12 -m venv venv
 source venv/bin/activate
 ```
 
-Instale as dependências:
+Após ativar o ambiente virtual, confirme a versão do Python:
+
+```bash
+python --version
+```
+
+O resultado esperado é Python 3.12.x ou superior.
+
+### 2. Atualizar o pip
+
+```bash
+python -m pip install --upgrade pip
+```
+
+### 3. Instalar as dependências
 
 ```bash
 pip install -r requirements.txt
 ```
 
+### 4. Configurar as variáveis de ambiente
+
 Crie o arquivo `.env` a partir do modelo:
+
+**Windows (CMD):**
+
+```cmd
+copy .env.example .env
+```
+
+**Linux/macOS ou Git Bash:**
 
 ```bash
 cp .env.example .env
