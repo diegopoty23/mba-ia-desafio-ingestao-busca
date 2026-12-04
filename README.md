@@ -57,6 +57,13 @@ python -m venv venv
 source venv/Scripts/activate
 ```
 
+**Windows (CMD):**
+
+```cmd
+python -m venv venv
+venv\Scripts\activate
+```
+
 **Linux/macOS:**
 
 ```bash
